@@ -1,4 +1,4 @@
-Welcome to the develop-template wiki!
+ソフトウエアエンジニア初学者向けの、チーム開発、Tipsなどを整理する。
 
 ## GitHub　マークダウン Tips
 
