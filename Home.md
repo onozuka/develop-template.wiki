@@ -1,5 +1,10 @@
 ソフトウエアエンジニア初学者向けの、チーム開発、Tipsなどを整理する。
 
+## PR
+
+- [github 1分で分かるプルリクエストのレビューの仕方](https://tamiblog.xyz/2022/01/29/post-2852/)
+- [プルリクエストのレビューについて \- GitHub Docs](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews)
+
 ## GitHub　マークダウン Tips
 
 ### 折りたたみ
