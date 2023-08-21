@@ -1,5 +1,8 @@
 ソフトウエアエンジニア初学者向けの、チーム開発、Tipsなどを整理する。
 
+## Projects
+[projectsのフィルター処理 \- GitHub Docs](https://docs.github.com/ja/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/filtering-projects)
+
 ## PR
 
 - [github 1分で分かるプルリクエストのレビューの仕方](https://tamiblog.xyz/2022/01/29/post-2852/)
