@@ -7,6 +7,7 @@
 
 - [github 1分で分かるプルリクエストのレビューの仕方](https://tamiblog.xyz/2022/01/29/post-2852/)
 - [プルリクエストのレビューについて \- GitHub Docs](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews)
+- [Gitのコミットメッセージの書き方（2023年ver\.）](https://zenn.dev/itosho/articles/git-commit-message-2023)
 
 ## GitHub　マークダウン Tips
 
